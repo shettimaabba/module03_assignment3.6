@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Amospikins Mentorship Program  helping beginners become confident web developers through guided practice, real projects, and mentor feedback.">
+  <title>Amospikins Mentorship Program | Become a Confident Web Developer</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ============ STICKY HEADER ============ -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="#top" class="brand">Amospikins</a>
+
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-hidden="true">
+      <label for="nav-toggle" class="nav-toggle-label" aria-label="Toggle navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
+
+      <nav class="main-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="#welcome">Welcome</a></li>
+          <li><a href="#products">Starter Kit</a></li>
+          <li><a href="#pricing">Pricing</a></li>
+          <li><a href="#testimonials">Stories</a></li>
+          <li><a href="#join" class="nav-cta">Join Now</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="top">
+    <div class="hero-inner">
+      <div class="hero-content">
+        <p class="hero-badge">Now Enrolling  Cohort 04</p>
+        <h1>Become a <em>Confident</em> Web Developer</h1>
+        <p class="hero-subtitle">
+          Guided practice, real projects, and feedback from experienced mentors.
+          Learn at your own pace with structured weekly sessions.
+        </p>
+        <div class="hero-actions">
+          <a href="#pricing" class="btn btn-primary">View Pricing</a>
+          <a href="#welcome" class="btn btn-ghost">Learn More</a>
+        </div>
+        <ul class="hero-trust">
+          <li>✓ Weekly live sessions</li>
+          <li>✓ Real project feedback</li>
+          <li>✓ Beginner-friendly</li>
+        </ul>
+      </div>
+
+      <div class="hero-stats">
+        <div class="stat-card">
+          <strong>120+</strong>
+          <span>Mentees Graduated</span>
+        </div>
+        <div class="stat-card">
+          <strong>36</strong>
+          <span>Weekly Sessions / Year</span>
+        </div>
+        <div class="stat-card">
+          <strong>94%</strong>
+          <span>Completion Rate</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <main>
+    <!-- ============ WELCOME ============ -->
+    <section class="intro" id="welcome">
+      <div class="section-head">
+        <p class="eyebrow">Why us</p>
+        <h2 class="section-title">Welcome to our mentorship program</h2>
+        <p class="section-subtitle">
+          We help beginners become confident web developers through guided practice.
+        </p>
+      </div>
+
+      <div class="feature-grid">
+        <article class="feature">
+          <div class="feature-icon">📘</div>
+          <h3>Structured Learning</h3>
+          <p>Weekly sessions that build from HTML and CSS foundations to real layouts.</p>
+        </article>
+        <article class="feature">
+          <div class="feature-icon">🛠️</div>
+          <h3>Build Real Projects</h3>
+          <p>Every module ends with a project you can publish and show to employers.</p>
+        </article>
+        <article class="feature">
+          <div class="feature-icon">💬</div>
+          <h3>Mentor Feedback</h3>
+          <p>Get code reviews and personal guidance from developers who have shipped.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ PRODUCTS ============ -->
+    <section class="products" id="products">
+      <div class="section-head">
+        <p class="eyebrow">Gear up</p>
+        <h2 class="section-title">Starter Kit</h2>
+      </div>
+
+      <article class="product featured">
+        <span class="product-tag">Recommended</span>
+        <h3>Laptop</h3>
+        <p class="price">₦89,900</p>
+        <p class="product-desc">Reliable machine for coding, previews and browser testing.</p>
+        <button>Buy Laptop</button>
+      </article>
+
+      <article class="product">
+        <h3>Keyboard</h3>
+        <p class="price">₦4,900</p>
+        <p class="product-desc">Comfortable keys for long practice sessions.</p>
+        <button>Buy Keyboard</button>
+      </article>
+
+      <article class="product">
+        <h3>Mouse</h3>
+        <p class="price">₦2,900</p>
+        <p class="product-desc">Precise control for design and debugging.</p>
+        <button disabled>Out of Stock</button>
+      </article>
+    </section>
+
+    <!-- ============ PRICING ============ -->
+    <section class="pricing" id="pricing">
+      <div class="section-head">
+        <p class="eyebrow">Plans</p>
+        <h2 class="section-title">Mentorship Pricing</h2>
+        <p class="section-subtitle">Choose the plan that fits your learning pace.</p>
+      </div>
+
+      <div class="pricing-grid">
+        <article class="plan">
+          <h3>Starter</h3>
+          <p class="plan-price">₦0<span>/month</span></p>
+          <ul>
+            <li>Weekly group sessions</li>
+            <li>Access to starter projects</li>
+            <li>Community chat access</li>
+          </ul>
+          <button>Choose Starter</button>
+        </article>
+
+        <article class="plan featured-plan">
+          <span class="badge">Most Popular</span>
+          <h3>Pro</h3>
+          <p class="plan-price">₦29,000<span>/month</span></p>
+          <ul>
+            <li>Everything in Starter</li>
+            <li>1-on-1 mentor feedback</li>
+            <li>Code reviews on every project</li>
+            <li>Priority session booking</li>
+          </ul>
+          <button>Choose Pro</button>
+        </article>
+
+        <article class="plan">
+          <h3>Team</h3>
+          <p class="plan-price">₦79,000<span>/month</span></p>
+          <ul>
+            <li>Everything in Pro</li>
+            <li>Up to 5 team members</li>
+            <li>Private workshop sessions</li>
+          </ul>
+          <button>Choose Team</button>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ TESTIMONIALS ============ -->
+    <section class="testimonials" id="testimonials">
+      <div class="section-head">
+        <p class="eyebrow">Stories</p>
+        <h2 class="section-title">What mentees say</h2>
+      </div>
+
+      <div class="testimonial-grid">
+        <blockquote class="testimonial">
+          <p>“The weekly feedback changed everything. I finally understood layouts and published my first portfolio.”</p>
+          <footer> Amina, Cohort 03</footer>
+        </blockquote>
+        <blockquote class="testimonial">
+          <p>“I came in knowing nothing about CSS. Six weeks later I built a responsive pricing page on my own.”</p>
+          <footer> Tunde, Cohort 03</footer>
+        </blockquote>
+        <blockquote class="testimonial">
+          <p>“The mentors are patient and the projects are practical. It feels like learning with a team.”</p>
+          <footer> Grace, Cohort 02</footer>
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- ============ JOIN / CTA ============ -->
+    <section class="join" id="join">
+      <div class="join-card">
+        <div class="join-copy">
+          <h2 class="section-title">Join the Program</h2>
+          <p>Leave your name and we will contact you.</p>
+        </div>
+        <form>
+          <div class="form-row">
+            <div class="form-field">
+              <label for="fullname">Full name</label>
+              <input type="text" id="fullname" name="fullname" placeholder="e.g. Shettima Abba">
+            </div>
+            <button type="submit">Send</button>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div>
+        <h4>Amospikins</h4>
+        <p>Mentorship for aspiring web developers.</p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#welcome">Welcome</a></li>
+          <li><a href="#products">Starter Kit</a></li>
+          <li><a href="#pricing">Pricing</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <p>hello@amospikins.dev</p>
+      </div>
+    </div>
+    <p class="copyright">&copy; 2026 Amospikins Mentorship Program</p>
+  </footer>
+
+  <!-- FIXED BACK TO TOP -->
+  <a href="#top" class="back-to-top" aria-label="Back to top">↑</a>
+
+</body>
+</html>
