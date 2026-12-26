@@ -3,7 +3,7 @@ Name: Shettima Abba
 Assignment number: 3.6
 GitHub repository URL: https://github.com/shetimaabba/module03_assignment3.6
 Live preview URL: https://shettimaabba.github.io/module03_assignment3.6/
-Direct social post URL: [paste your 3.6 X post link here]
+Direct social post URL: https://x.com/dev_fadawu/status/2136880974830928285
 
 ## What I built
 I built the complete, responsive Amospikins Mentorship Program website,
